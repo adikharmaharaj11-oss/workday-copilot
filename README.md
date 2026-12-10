@@ -1,62 +1,147 @@
-# Workday Copilot
+# AI Workplace Productivity Assistant
 
-Build a modern, responsive SaaS web application called AI Workplace Productivity Assistant.
+### Work Smarter. Plan Better. Achieve More.
 
-Design: Create a clean, professional dashboard with a dark charcoal/black background, bold red accents, white text, modern cards, subtle shadows and a collapsible sidebar. Use a premium SaaS-style layout.
+## 1. Project Overview
 
-Core Features:
+The **AI Workplace Productivity Assistant** is a modern, responsive web application designed to help professionals improve workplace productivity through AI-powered tools.
 
-AI Task Planner: Generate personalised daily and weekly schedules from user-entered tasks. Prioritise tasks by urgency, importance and deadlines. Allow users to edit, delete and mark tasks as completed.
+The application combines task planning, research assistance and an interactive AI chatbot into one central dashboard. It aims to simplify everyday workplace activities, improve time management and support better decision-making.
 
-AI Research Assistant: Accept topics, pasted text or website URLs. Generate detailed summaries, key insights, recommendations and actionable findings.
+## 2. Key Features
 
-AI Workplace Chatbot: Provide an interactive assistant that answers workplace questions, assists with HR tasks, professional writing, emails, reports, brainstorming and productivity.
+### AI Task Planner
+- Generate personalised daily and weekly schedules.
+- Prioritise tasks based on urgency and importance.
+- Organise deadlines and workplace responsibilities.
+- Edit, delete and track completed tasks.
 
-Requirements:
+### AI Research Assistant
+- Research topics and workplace-related questions.
+- Summarise pasted articles and website content.
+- Extract key insights and important findings.
+- Generate recommendations and actionable suggestions.
 
-AI-generated, context-aware responses, not generic templates.
+### AI Workplace Chatbot
+- Interactive workplace AI assistant.
+- Assist with professional emails and reports.
+- Support HR-related questions and workplace tasks.
+- Generate ideas and improve productivity.
+- Respond to user prompts with relevant answers.
 
-Structured prompts for each AI feature.
+## 3. Technology Stack
 
-Editable and copyable AI-generated outputs.
+The application is designed using:
 
-Responsive desktop and mobile design.
+- **React** – Frontend development.
+- **Tailwind CSS** – Responsive styling and interface design.
+- **JavaScript** – Application functionality.
+- **LocalStorage** – Basic browser-based data persistence.
+- **Lovable AI** – Application development and interface generation.
 
-Sidebar navigation: Dashboard, Task Planner, Research Assistant, AI Chat and Settings.
+## 4. Design and User Experience
 
-Dashboard with productivity statistics and recent activity.
+The application features:
 
-Include a Responsible AI disclaimer highlighting accuracy, privacy and human oversight.
+- Modern SaaS-inspired dashboard.
+- Dark charcoal and black interface.
+- Red accent colours.
+- Responsive desktop and mobile layouts.
+- Sidebar navigation.
+- Editable and copyable AI-generated outputs.
+- Clean and user-friendly interface.
 
-Technical constraints:
+## 5. Application Navigation
 
-Frontend only. No backend, database, authentication or server setup.
+The application includes the following sections:
 
-Use React, Tailwind CSS and localStorage for basic browser-based persistence.
+1. Dashboard
+2. AI Task Planner
+3. AI Research Assistant
+4. AI Workplace Chat
+5. Settings
 
-Use client-side AI integration only if supported; never pretend simulated responses are real AI-generated responses.
+## 6. Getting Started
 
-Keep the architecture simple and lightweight.
+### Prerequisites
 
-Important: Prioritise a fully functional, visually polished application over unnecessary features. Build all sections with working navigation and interactions. Make the interface look like a professional AI-powered workplace SaaS product.
+- A modern web browser.
+- Node.js and npm (if running the project locally).
+- Access to the project source code.
 
-This project was built with [Lovable](https://lovable.dev).
+### Installation
 
-## Build with Lovable
+Clone the repository:
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/b9675876-74e8-4a29-9c11-8ef8d62ab089).
+```bash
+git clone https://github.com/YOUR-USERNAME/ai-workplace-productivity-assistant.git
+```
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+Navigate to the project directory:
 
-## Development
+```bash
+cd ai-workplace-productivity-assistant
+```
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+Install dependencies:
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
+
+Open the local development URL displayed in your terminal.
+
+## 7. Responsible AI
+
+This application promotes responsible AI usage by encouraging:
+
+- Human oversight of AI-generated information.
+- Verification of important information before use.
+- Responsible handling of workplace information.
+- Awareness of privacy and data protection.
+- Critical evaluation of AI recommendations.
+
+AI-generated content should be reviewed before being used for professional decisions.
+
+## 8. Project Limitations
+
+- The application is designed as a frontend-only solution.
+- No dedicated backend or database is included.
+- LocalStorage provides basic browser-based persistence.
+- Actual AI-generated responses require a supported AI model integration.
+- Website research depends on available access to the supplied content.
+
+## 9. Future Improvements
+
+Potential future enhancements include:
+
+- Calendar integration.
+- Advanced task analytics.
+- AI-powered document generation.
+- Exporting schedules and research reports.
+- Additional workplace productivity tools.
+- Secure AI integration.
+
+## 10. Author
+
+**Project:** AI Workplace Productivity Assistant
+
+**Developed by:** Adikhar Maharaj
+
+**Development Platform:** Lovable AI
+
+## 11. Licence
+
+This project is developed for educational and productivity purposes. All rights reserved unless otherwise specified.
+
+---
+
+**AI Workplace Productivity Assistant**
+
+*Transforming everyday workplace activities through intelligent productivity tools.*
